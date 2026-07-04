@@ -1,5 +1,6 @@
 package com.parkinglot.domain.model.vehicle;
 
+import com.parkinglot.domain.enums.SpotType;
 import com.parkinglot.domain.enums.VehicleType;
 
 public class MotorCycle extends Vehicle
@@ -10,8 +11,8 @@ public class MotorCycle extends Vehicle
     }
 
     @Override
-    public int getRequiredSpots()
+    public SpotType getRequiredSpotType()
     {
-        return 1;
+        return SpotType.MOTORCYCLE;
     }
 }

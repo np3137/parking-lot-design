@@ -4,5 +4,7 @@ public enum SpotType
 {
     LARGE,
     COMPACT,
-    MOTORCYCLE
+    ELECTRIC,
+    MOTORCYCLE,
+    HANDICAPPED
 }

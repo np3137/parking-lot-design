@@ -1,5 +1,6 @@
 package com.parkinglot.domain.model.vehicle;
 
+import com.parkinglot.domain.enums.SpotType;
 import com.parkinglot.domain.enums.VehicleType;
 
 public class Truck extends Vehicle
@@ -10,8 +11,8 @@ public class Truck extends Vehicle
     }
 
     @Override
-    public int getRequiredSpots()
+    public SpotType getRequiredSpotType()
     {
-        return 2;
+        return SpotType.LARGE;
     }
 }

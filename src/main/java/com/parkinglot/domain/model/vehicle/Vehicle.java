@@ -1,10 +1,12 @@
 package com.parkinglot.domain.model.vehicle;
 
+import com.parkinglot.domain.enums.SpotType;
 import com.parkinglot.domain.enums.VehicleType;
 
 import java.util.Objects;
 
-public abstract class Vehicle implements Parkable {
+public abstract class Vehicle implements Parkable
+{
     private final String licensePlate;
     private final VehicleType vehicleType;
 
@@ -13,7 +15,7 @@ public abstract class Vehicle implements Parkable {
         this.vehicleType = vehicleType;
     }
 
-    public abstract int getRequiredSpots();
+    public abstract SpotType getRequiredSpotType();
 
     public String getLicensePlate() {
         return licensePlate;
@@ -39,7 +41,6 @@ public abstract class Vehicle implements Parkable {
     public int hashCode() {
         return Objects.hash(licensePlate);
     }
-
 }
 /*
 How equals() and hashCode() works?

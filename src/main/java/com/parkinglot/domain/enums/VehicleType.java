@@ -6,5 +6,6 @@ public enum VehicleType
     BUS,
     TRUCK,
     ELECTRIC,
-    MOTORCYCLE
+    MOTORCYCLE,
+    HANDICAPPED
 }

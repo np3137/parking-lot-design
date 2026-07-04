@@ -3,18 +3,15 @@ package com.parkinglot.domain.model.spot;
 import com.parkinglot.domain.enums.SpotType;
 import com.parkinglot.domain.model.vehicle.Parkable;
 
-public class ParkingSpot {
+public abstract class ParkingSpot {
     private final String spotId;
     private final String floorId;
-    private final SpotType spotType;
     private volatile boolean isOccupied;
     private volatile Parkable parkedVehicle;
 
-
-    public ParkingSpot(String spotId, String floorId, SpotType spotType) {
+    public ParkingSpot(String spotId, String floorId) {
         this.spotId = spotId;
         this.floorId = floorId;
-        this.spotType = spotType;
         this.isOccupied = false;
         this.parkedVehicle = null;
     }
@@ -41,13 +38,11 @@ public class ParkingSpot {
         return spotId;
     }
 
-    public SpotType getSpotType() {
-        return spotType;
-    }
-
     public String getFloorId() {
         return floorId;
     }
+
+    public abstract SpotType getSpotType();
 
     public boolean isOccupied() {
         return isOccupied;
